@@ -1,8 +1,8 @@
-# Yant Scoop Bucket
+# Isurus Scoop Bucket
 
-Official [Scoop](https://scoop.sh) bucket for **[Yant](https://github.com/yantna/yant)** on Windows.
+Official [Scoop](https://scoop.sh) bucket for **[Isurus](https://github.com/__ORG_ISURUSNA__/isurus)** on Windows.
 
 ```powershell
-scoop bucket add yantna https://github.com/yantna/scoop-bucket
-scoop install yant
+scoop bucket add __ORG_ISURUSNA__ https://github.com/__ORG_ISURUSNA__/scoop-bucket
+scoop install isurus
 ```
